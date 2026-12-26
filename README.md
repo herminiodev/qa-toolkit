@@ -75,7 +75,7 @@ place(names__en="")  # changes one nested field
 place.without("names__pt")  # removes one
 ```
 
-A misspelled field raises `KeyError`, so a typing mistake cannot make a test pass by accident.
+A path through a field that does not exist, such as `nmaes__en`, raises `KeyError`. A new name at the end is added, so a test can also send a field that the API should refuse.
 
 ## Limits
 
